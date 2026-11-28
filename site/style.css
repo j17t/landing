@@ -1,0 +1,104 @@
+:root {
+  --bg: #ffffff;
+  --fg: #17191f;
+  --muted: #5d6270;
+  --line: #e3e5ea;
+  --pink: #c42a5c;
+  --gold: #c08a1e;
+  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17191f;
+    --fg: #eef0f3;
+    --muted: #9aa0ad;
+    --line: #2a2d36;
+    --pink: #ec5f8c;
+    --gold: #daae51;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--fg);
+  font: 17px/1.6 var(--sans);
+}
+
+.wrap {
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding-left: max(1.5rem, env(safe-area-inset-left));
+  padding-right: max(1.5rem, env(safe-area-inset-right));
+}
+
+header { padding-block: 2rem; }
+
+.logo { display: block; height: 2.25rem; width: auto; }
+
+main { flex: 1; display: grid; gap: 4.5rem; padding-block: 3rem 5rem; }
+
+.hero { display: grid; gap: 1.25rem; max-width: 44rem; }
+
+.eyebrow {
+  margin: 0;
+  font: 500 0.8rem/1 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pink);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 1.4rem + 3.6vw, 3.75rem);
+  font-weight: 650;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+/* The wordmark's cursor, closing the headline. */
+.cursor {
+  display: inline-block;
+  width: 0.5em;
+  height: 0.14em;
+  margin-left: 0.12em;
+  background: var(--gold);
+  vertical-align: baseline;
+}
+
+.lede { margin: 0; max-width: 38rem; font-size: 1.2rem; color: var(--muted); text-wrap: pretty; }
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  border-top: 1px solid var(--line);
+}
+
+.service {
+  display: grid;
+  gap: 0.4rem;
+  align-content: start;
+  padding: 1.75rem 2rem 1.75rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.service h2 { margin: 0; font-size: 1.1rem; font-weight: 600; }
+
+.service p { margin: 0; color: var(--muted); max-width: 30rem; }
+
+footer { padding-block: 2rem; color: var(--muted); font-size: 0.875rem; }
+
+footer p { margin: 0; }
