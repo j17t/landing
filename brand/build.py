@@ -85,7 +85,6 @@ def main():
         BRAND / "logo-wide-dark.svg": wordmark(INK_DARK, PINK, GOLD),
         BRAND / "logo-square.svg": square(104),
         BRAND / "avatar.svg": square(0),
-        SITE / "logo-light.svg": wordmark(INK, PINK, GOLD_ON_LIGHT),
         SITE / "logo-dark.svg": wordmark(INK_DARK, PINK, GOLD),
         SITE / "favicon.svg": square(104),
     }
