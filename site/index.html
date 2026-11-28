@@ -5,8 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>J17T Consultants</title>
   <meta name="description" content="J17T Consultants builds and looks after software for businesses: applications, the systems around them, and the infrastructure they run on.">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#17191f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#17191f">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://j17t.ca/">
   <meta property="og:title" content="J17T Consultants">
@@ -20,21 +19,20 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="wrap">
-    <picture>
-      <source srcset="logo-dark.svg" media="(prefers-color-scheme: dark)">
-      <img class="logo" src="logo-light.svg" alt="J17T" width="349" height="140">
-    </picture>
-  </header>
+  <div class="band">
+    <header class="wrap">
+      <img class="logo" src="logo-dark.svg" alt="J17T" width="349" height="140">
+    </header>
 
-  <main class="wrap">
-    <section class="hero">
-      <p class="eyebrow">IT and software consulting</p>
-      <h1>Software that works, and keeps working.<span class="cursor" aria-hidden="true"></span></h1>
+    <section class="wrap hero">
+      <p class="prompt"><span>~/j17t</span> $ services --list</p>
+      <h1>Software that works, and <em>keeps working</em>.<span class="cursor" aria-hidden="true"></span></h1>
       <p class="lede">J17T Consultants builds and looks after software for businesses: applications, the systems
         around them, and the infrastructure they run on.</p>
     </section>
+  </div>
 
+  <main class="wrap">
     <section class="services" aria-label="Services">
       <div class="service">
         <h2>Software development</h2>
